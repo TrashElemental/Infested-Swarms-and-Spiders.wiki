@@ -70,22 +70,35 @@ Certain mobs from this mod will drop Chitin on death. This material can be craft
 Additionally, this mod adds three new redstone blocks, the Spinneret, Spider Trap and the Silverfish Trap. The Spinneret will cover blocks above it in temporary Cobweb traps when activated, and the Silverfish Trap will crumble, releasing between 5-8 Attack Silverfish that will go after anything they perceive as a threat, including you. The Spider Trap does much the same, but only released 3-5 more powerful Attack Spiders, that leave behind Cobweb Traps on death.
 
 # Future Content Updates
-I would like to add quite a bit to this mod, but before I add anything else, I want to try and actually learn java (this mod is Mcreator, in case you couldn't tell.) Here's a tentative roadmap. Anything beneath here may or may not make it in, it's just what I have planned.
+I have a good amount of plans for this mod, after I get it rolling in both 1.20.1 and 1.21. At time of writing, I've got the java recode out in 1.20.1, and once I get it to 1.21, I'll start working on updates, in between other projects. Anything listed here may or may not make it in, no promises. 
 
-### Infested Ores
-Infested variants of Deepslate ores that can be found deep underground. Like Infested blocks, they spawn a silverfish when broken. Instead of dropping a full ore, they can only drop a few nuggets. Would not replace naturally generating ores, only deepslate and other stone blocks. May have a rare chance to spawn 3 Jewel Beetles instead of Silverfish.
+### The Bee Update
+Adds content relating to bees. Bee minions as an alternative to silverfish and spiders, a new Bee Trap block.
+* New Item - Swarm Cell: When used, it will summon up to 3 bee minions to attack. It can be placed on an 'automatic' mode where it will replenish your minions as they go down. You can have no more than 3 out at a time.
+* Compat for other mod armors and weapons that are themed around bees, allowing Infested and Parasitoid to summon bees for them.
 
-### Kinsects
-Adds a system based on the Kinsects from Monster Hunter. Three types will be available, that can be sent out to attack enemies and return to give you an effect, that would be healing, resistance, or strength. They could also be upgraded to be faster, deal more damage, or have a more potent effect.
+### Spider Alchemy Update
+Adds a new system based on the throwable spiders from Skyrim's Dragonborn DLC. 
+* Adds several spiders that will inflict elemental effects when they attack or are attacked.
+* 'Damaged' spiders can be used as stationary traps.
+* More utility oriented spiders like ones with a portable inventory, ones that can turn enemies against each other, or ones that can give nearby entities the glowing effect.
 
-### Skyrim Spiders
-Adds a system based on the Spider Crafting mechanic from the Dragonborn DLC of Skyrim. These spiders could be thrown to inflict elemental damage of differing types, or create a pack spider that would have a portable inventory.
+### Luna Moth and Sylph
+Adds a new mob, and a new system based on Kinsects from Monster Hunter
+* Luna Moth - An ethereal entity that can spawn on a full moon. If given a certain item, or rarely when killed, it will drop a Sylph Egg or Moth Scales.
+* Sylph - Craft your Sylph egg with a special item to get one of three of the Sylph types. Sylph will fly out of your inventory to attack, and give you an effect when they return. They can heal you, give you strength, or give you resistance. 
+* Curios - Craft with Moth Scales to get curios that can empower your insect allies or yourself.
 
-### Luna Moth
-A mythical angelic being that appears on the full moon, bestowing her scales which can be used to craft Curios. 
+### The Pestilence Update
+Adds a new item and mobs based on the Abyss item from The Binding of Isaac. Also adds a new armor.
+* The Pestilence Set - A netherite upgrade to the Chitin and Spider sets that has the benefits of both, and unique effects of its own.
+* Abyss - Sacrifice an entire stack of items to the Abyss to get a locust that is immune to damage, and will support you in battle. Sacrificing certain types of items may result in special locusts.
 
-### Antlions
-A desert-dwelling insect that lurks beneath the sand, waiting for creatures to walk over it to snap its jaws shut. While it cannot be tamed, it has a habit of burping up inedible materials from the mobs it eats, such as nuggets of iron, copper, gold, chunks of chitin, string, arrows, and more.
-
-### Apollyon's Abyss
-Inspired by the Abyss Item and Locusts from 'The Binding of Isaac.' Feed the abyss an entire stack of items, and it will reward you with a locust to guard you from enemies.
+### Unnamed Expansion Update
+Adds some more content to the original lineup of entities from this mod, and also adds some new equipment, features, and fills out mod compat.
+* Mantis Rework - Change up the mantis so that it's only one entity with a skin dependent on the biome it spawns in. This will allow for more unique skins (maybe one based on baby orchid mantises, maybe a mantis shrimp one if it spawns on a beach.)
+* Crimson Beetles - Adds a new behavior to Crimson Beetles that will let them eat Rotten Flesh for a chance to give you gold, or a bone meal that works on Nether Wart. Additionally, if they go to the Overworld, they will become Zombeetles that attack other arthropods and crops.
+* Khepri - If you cure a Zombeetle and perform some additional steps, you can get a new pet called a Khepri, based on Shedinja from Pokemon. It has one health, but is immune to most damage types other than fire and Smite. 
+* Drakefly - A new bug for the End Dimension that will give players Dragon's Breath if they feed it a honey bottle.
+* Infested Ores - New infested ore blocks might replace deepslate blocks. When broken, they will give a few nuggets of raw ore, but also spawn Silverfish, and have a possibility to spawn a few Jewel Beetles.
+* Mod Compat - Add compatibility for Spawn (Ants), Ice and Fire (Myrmex), Goety (Wartlings), and Farmer's Delight (undecided if I'll add any new items or just make existing recipes compatible with their systems.)
