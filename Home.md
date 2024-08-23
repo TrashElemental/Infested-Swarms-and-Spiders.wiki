@@ -72,9 +72,6 @@ Additionally, this mod adds three new redstone blocks, the Spinneret, Spider Tra
 # Future Content Updates
 I would like to add quite a bit to this mod, but before I add anything else, I want to try and actually learn java (this mod is Mcreator, in case you couldn't tell.) Here's a tentative roadmap. Anything beneath here may or may not make it in, it's just what I have planned.
 
-### Java Recode
-Remakes the mod in java, as well as adding the ability to climb walls to the spider armor. Hopefully also fix the bug that clears the spider's eye color on leaving and rejoining a world.
-
 ### Infested Ores
 Infested variants of Deepslate ores that can be found deep underground. Like Infested blocks, they spawn a silverfish when broken. Instead of dropping a full ore, they can only drop a few nuggets. Would not replace naturally generating ores, only deepslate and other stone blocks. May have a rare chance to spawn 3 Jewel Beetles instead of Silverfish.
 
