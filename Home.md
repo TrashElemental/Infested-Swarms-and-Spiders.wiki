@@ -27,8 +27,8 @@ You may come across tiny, skittish insects when you break certain blocks. These 
 
 Jewel Beetles will run away quickly, and despawn after ten seconds, so hunt them down as quickly as you can! Inspired by the Iridescent Flint and Glint Beetles from Pikmin. 
 
-### Tamed Spiders and Silverfish 
-Rarely, spiders and silverfish will drop their eggs (silverfish eggs may also drop from infested blocks.) These eggs can be used to spawn a friendly variant of the mob. Using Silverfish Eggs will spawn two friendly silverfish, although they won't stay with you for very long before going off to join a wild colony. Spider Eggs, however, will spawn a persistent ally. While it does not have as much health as a tamed Wolf, it makes up for it with its ability to inflict potion effects on your foes. By default, the effect is poison, but feeding it items that can be used to brew negative potions (and some others) can change the effect. You can also personalize your spider by using dye to change the color of its eyes. 
+### Tamed Spiders, Silverfish, and Bees 
+Rarely, spiders, bees, and silverfish will drop their eggs (silverfish eggs may also drop from infested blocks, and bee eggs may drop from beehives and bee nests.) These eggs can be used to spawn a friendly variant of the mob. Using Silverfish Eggs will spawn 2-3 friendly silverfish, although they won't stay with you for very long before going off to join a wild colony. Bee eggs will do much the same, although they only spawn 1-2 stronger minions that die upon attacking, and inflict poison. Spider Eggs, however, will spawn a persistent ally. While it does not have as much health as a tamed Wolf, it makes up for it with its ability to inflict potion effects on your foes. By default, the effect is poison, but feeding it items that can be used to brew negative potions (and some others) can change the effect. You can also personalize your spider by using dye to change the color of its eyes.
 
 Your spider can have the following potion effects:
 * Poison: Default, or by feeding it Spider Eye.
@@ -42,7 +42,7 @@ Your spider can have the following potion effects:
  
 ![A lineup of all the possible eye colors of tamed spiders, during the night, showing off the glowing textures.](https://cdn.modrinth.com/data/cached_images/b282cc0c8bd8a5aaba98ee1ffaba14e7ccc6b39f.png)
 
-Additionally, Silverfish Eggs and Spider Eggs can be placed in dispensers, to create a temporary attack silverfish, or a stronger attack spider that can inflict poison and leaves behind a cobweb trap when killed. If Silverfish eggs are placed in a crafting grid with a block that has an Infested variant, you can craft the Infested version of the block. Spider Eggs can also be used with String to craft Cobwebs.
+Additionally, Silverfish Eggs, Bee Eggs, and Spider Eggs can be placed in dispensers, to create a temporary attack silverfish, or a stronger attack spider that can inflict poison and leaves behind a cobweb trap when killed. Bee Eggs will create an attack bee that inflicts poison II and has a stronger attack, but dies upon dealing damage.
 
 ### Brilliant Beetles
 Based on the mob of the same name from Minecraft Legends, the Brilliant Beetle is a tameable mount that, while slower than a horse, is capable of scaling walls and slowly gliding to the ground.
@@ -54,7 +54,14 @@ The Brilliant Beetle can be found in Jungle Biomes, bred with Cookies, and tamed
 Infested also adds two new armors, the Spider and Chitin Armors.
 
 * The Spider Armor will grant you night vision, as well as causing you to deal bonus damage to entities trapped in cobwebs. Additionally, you can create your own temporary cobweb traps, by shift right clicking on the ground when wearing the full set to give yourself four, or by being hit while wearing the armor. You can move freely through these traps while wearing the Spider Boots. Slaying an enemy in cobwebs while holding a weapon will spawn a Spider Minion for thirty seconds.
-* The Chitin Armor grants some additional armor toughness, as well as allowing you to mimic the Ambush ability of the Mantis. Sneak while wearing the full armor set to go invisible and slow yourself down, dealing more damage to the first entity you hit before the effect expires. This armor also grants one level of the Parasitioid and Infested enchantments.
+* The Chitin Armor grants some additional armor toughness, as well as allowing you to mimic the Ambush ability of the Mantis. Sneak while wearing the full armor set to go invisible and slow yourself down, dealing more damage to the first entity you hit before the effect expires. This armor also grants one level of the Parasitoid and Infested enchantments.
+
+### Swarm Cells
+A new tool type that can be used as a reusable source of minions.
+
+These items can be used to generate a number of minion mobs, up to the maximum amount for the specific swarm cell you're using. If you try to generate more than that maximum, it will fail, even if the minions you currently have out are from a different type of swarm cell. These minions will stay with you until they die, or you dismiss them by using the item on them. You can crouch-use a swarm cell to set it to an 'automatic' mode that will slowly replenish your minions as long as you have it in your inventory.
+
+There are currently three types of Swarm Cells, one for bees, one for silverfish, and one for spiders. This may be expanded in the future with mobs from other mods. Inspired by the Glowing Womb charm from Hollow Knight.
 
 ### Enchantments
 Three new enchantments are added:
@@ -62,6 +69,7 @@ Three new enchantments are added:
 * Infested: Applicable to shields and chest armor. When you are hit with an attack, you will spawn a friendly silverfish to assist you for a short time. Wearing the Spider chest armor will replace the silverfish with Spiders.
 * Parasitoid: Applicable to weapons. When you slay an enemy with an attack, a friendly silverfish will hatch from it, assisting you for a short time. Wearing the Spider chest armor will replace the silverfish with Spiders.
 * Ensnaring Strike: Applicable to weapons. Consumes slightly more durability to temporarily ensnare hit enemies in cobwebs, slowing them down.
+* Conjured Swarm: Applicable to swarm cells. Instead of consuming durability to spawn mobs, the swarm cell will consume your experience points.
 
 
 ### New Blocks
@@ -69,13 +77,20 @@ Certain mobs from this mod will drop Chitin on death. This material can be craft
 
 Additionally, this mod adds three new redstone blocks, the Spinneret, Spider Trap and the Silverfish Trap. The Spinneret will cover blocks above it in temporary Cobweb traps when activated, and the Silverfish Trap will crumble, releasing between 5-8 Attack Silverfish that will go after anything they perceive as a threat, including you. The Spider Trap does much the same, but only released 3-5 more powerful Attack Spiders, that leave behind Cobweb Traps on death.
 
-# Future Content Updates
-I have a good amount of plans for this mod, after I get it rolling in both 1.20.1 and 1.21. At time of writing, I've got the java recode out in 1.20.1, and once I get it to 1.21, I'll start working on updates, in between other projects. Anything listed here may or may not make it in, no promises. 
+### Added Vanilla Recipes
+* Cobweb can be crafted with Spider Eggs and String
+* Any vanilla block that has an Infested variant can be crafted with the non-infested block and Silverfish Eggs.
+* A Bee Nest can be crafted with Bee Eggs and Honeycomb.
 
-### The Bee Update
-Adds content relating to bees. Bee minions as an alternative to silverfish and spiders, a new Bee Trap block.
-* New Item - Swarm Cell: When used, it will summon up to 3 bee minions to attack. It can be placed on an 'automatic' mode where it will replenish your minions as they go down. You can have no more than 3 out at a time.
-* Compat for other mod armors and weapons that are themed around bees, allowing Infested and Parasitoid to summon bees for them.
+# Future Content Updates
+Everything listed here may or may not make it in, and I don't have an estimate on time, as I work on mods when I can, and I also have other projects I'd like to make.
+
+### Compat Update
+* Bumblezone - Armors and weapons from that mod will produce Bees when the Infested or Parasitoid enchantments are triggered.
+* Queen Bee - The Stinger Sword will produce Bees when the Parasitoid enchantment is triggered.
+* Goety - The Warlock Robes will produce Spiders when the Infested or Parasitoid enchantments are triggered. May also make a Swarm Cell for Wartlings. Make Infested's spider eggs interchangeable with Goety's in recipes for that mod.
+* Spawn - May make a Swarm Cell for Ants. Add a recipe for Ant Pupa by brewing Silverfish Eggs with dirt.
+* Ice and Fire: Dragons - Armors and weapons from that mod that use Myrmex materials will produce Myrmex Swarmers when triggered. May also make a Swarm Cell for Myrmex Swarmers. Trouble is they built their own system for "taming" Myrmex, so I won't be able to use my current logic. Add a recipe for Myrmex eggs by brewing Silverfish Eggs with Myrmex Chitin.
 
 ### Spider Alchemy Update
 Adds a new system based on the throwable spiders from Skyrim's Dragonborn DLC. 
@@ -101,4 +116,3 @@ Adds some more content to the original lineup of entities from this mod, and als
 * Khepri - If you cure a Zombeetle and perform some additional steps, you can get a new pet called a Khepri, based on Shedinja from Pokemon. It has one health, but is immune to most damage types other than fire and Smite. 
 * Drakefly - A new bug for the End Dimension that will give players Dragon's Breath if they feed it a honey bottle.
 * Infested Ores - New infested ore blocks might replace deepslate blocks. When broken, they will give a few nuggets of raw ore, but also spawn Silverfish, and have a possibility to spawn a few Jewel Beetles.
-* Mod Compat - Add compatibility for Spawn (Ants), Ice and Fire (Myrmex), Goety (Wartlings), and Farmer's Delight (undecided if I'll add any new items or just make existing recipes compatible with their systems.)
