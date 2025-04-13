@@ -1,4 +1,4 @@
-_(Requires GeckoLib. Check the wiki for more detailed information and plans for future expansions.)_
+
 # Infested!
 This mod adds a variety of content relating to insects and spiders, expanding the role and function of vanilla Spiders and Silverfish, and adding a number of completely new insect mobs. This mod also adds new armors obtainable via craftable Armor Trims, new enchantments, a new potion recipe for the Resistance effect, and new pets and minions.
 
