@@ -36,6 +36,8 @@ Rarely, Spiders, Bees, and Silverfish may drop new egg items. These can also be 
 
 Spider Eggs, however, will spawn a persistent ally. While a Tamed Spider does not have as much health as a tamed Wolf, it makes up for it with its ability to inflict potion effects on your foes. By default, the effect is poison, but feeding it items that can be used to brew certain negative potions (and some others) can change the effect. You can also personalize your spider by using dye to change the color of its eyes. 
 
+You can also apply Spider Armor to your tamed spider, which behaves like Wolf Armor, effectively giving it a pool of 20 additional hit points that represent the armor's durability. Use shears to remove the armor, but it will not be returned to you if you do. As a tradeoff, you can carry an entire stack, allowing you to reapply it on the fly if the spider's armor breaks. The durability can also be repaired with bones. The texture for this armor is based on the Bone Spider from Minecraft Earth.
+
 Your spider can have the following potion effects:
 
 * Poison: Default, or by feeding it Spider Eye.
@@ -67,6 +69,10 @@ Infested also adds new armors and weapons, obtainable by crafting special armor 
 * Bee Armor - This armor gives the wearer the Jump Boost effect, and also allows you to crouch to give yourself Slow Falling. This armor synergizes well with Swarm Cells, with each piece that you wear increasing the number of minions you can have out at a given time. Appearance somewhat inspired by the Bee Suit from Minecraft Earth.
 * Stinger Poniard - A rapier styled after Bees. This weapon comes with a free level of the Parasitoid enchantment, and for every piece of the Bee Set you wear, it has a stacking chance to summon a temporary bee minion when you strike an enemy. Based on the Bee Rapier from Minecraft Dungeons.
 
+There are also a few items that can be hurled like snowballs:
+* Cobweb Bomb - Upon hitting an enemy or a block, it will cover nearby ground with temporary cobweb traps, slowing any entity within them.
+* Spider Egg Sac - Upon hitting an enemy or a block, it will spawn some temporary Spider Minions that will fight for you.
+
 ### Swarm Cells
 A new tool type that can be used as a reusable source of minions.
 
@@ -81,6 +87,24 @@ Four new enchantments are added:
 * Parasitoid: Applicable to weapons. When you slay an enemy with an attack, a friendly silverfish will hatch from it, assisting you for a short time. Wearing the Spider chest armor will replace the silverfish with Spiders.
 * Ensnaring Strike: Applicable to weapons. Consumes slightly more durability to temporarily ensnare hit enemies in cobwebs, slowing them down.
 * Conjured Swarm: Applicable to swarm cells. Instead of consuming durability to spawn mobs, the swarm cell will consume your experience points.
+
+
+### Spider Alchemy
+By brewing Spider Eggs with certain ingredients, you can transform them into Elemental Spider eggs, infused with one of five special abilities which range from igniting foes to causing them to randomly attack each other. Based on the Spider Scrolls from Skyrim's Dragonborn DLC.
+
+There are three types to choose from:
+* Jumping Spiders: The default type, will seek out monsters and protect you. Upon attacking, they will detonate in an elemental explosion.
+* Damaged Spiders: A spider that has been rendered immobile and highly volatile by brewing with Glowstone Dust. Upon being damaged or an unfriendly entity straying too close to it, it will detonate. Essentially a living landmine or grenade.
+*  Cloaked Spiders: A spider that has been made more powerful by brewing with Redstone. Does not detonate, but has more health and deals more damage. Each of its attacks will inflict its elemental effect.
+
+There are five different elemental types. 
+* Fire: Ignites targets.
+* Ice: Freezes targets, slowing them and dealing damage over time.
+* Lightning: Stuns enemies briefly, slowing them to a halt.
+* Blast: Deals more damage upon exploding, knocks targets away. Has no cloaked variant.
+* Psychic: Causes targets to forget their current attack target, and attack a random nearby entity (which cannot include you or any of your allies.) Has no cloaked variant.
+
+Each piece of the Spider Armor set you wear adds a stacking 20% chance to spawn an additional elemental spider. Interact with an elemental spider to cause it to return to you as its egg item. If the spider was an additional spider spawned via the Spider set, it will not return an egg, but can still be dismissed this way.
 
 
 ### New Blocks
@@ -101,12 +125,6 @@ Certain weapons and armors from other mods (namely the Bumblezone, Minecraft Dun
 
 # Future Content Updates
 Everything listed here may or may not make it in, and I don't have an estimate on time, as I work on mods when I can, and I also have other projects I'd like to make.
-
-### Spider Alchemy Update
-Adds a new system based on the throwable spiders from Skyrim's Dragonborn DLC. 
-* Adds several spiders that will inflict elemental effects when they attack or are attacked.
-* 'Damaged' spiders can be used as stationary traps.
-* More utility oriented spiders like ones with a portable inventory, ones that can turn enemies against each other, or ones that can give nearby entities the glowing effect.
 
 ### Luna Moth and Sylph
 Adds a new mob, and a new system based on Kinsects from Monster Hunter
